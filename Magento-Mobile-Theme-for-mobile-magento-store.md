@@ -9,3 +9,4 @@ Wonderful opportunity:
 
 - Secondly, two popular Magento themes of our store namely Lingerie Store and Magento Fashion Theme are also on offer at discount price if you buy them together with this above package.
 
+Read more: [http://cmsideas.net/magento-mobile-theme.html](http://cmsideas.net/magento-mobile-theme.html)
